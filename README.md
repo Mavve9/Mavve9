@@ -1,16 +1,36 @@
-## Hi there 👋
+## Hey, ich bin Marvin 👋
 
-<!--
-**Mavve9/Mavve9** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior QA Engineer aus Leipzig | ISTQB in Vorbereitung | Quereinsteiger
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Was ich mache
+
+Ich schließe gerade meine Umschulung zum Softwareentwickler 
+an der Masterschool ab — mit Fokus auf Quality Assurance.
+
+7 Jahre im technischen Handwerk haben mir beigebracht wie man 
+Fehler systematisch eingrezt, dokumentiert und kommuniziert.
+Jetzt mache ich das mit Code.
+
+---
+
+## Tech Stack
+
+- 🐍 Python
+- 🗄️ SQL / SQLite
+- 🌐 HTML / CSS
+- 🔧 Git
+- 🧪 Manual Testing · Test Case Design · Bug Reporting
+
+---
+
+## Was ich suche
+
+Praktikumsplatz im QA-Bereich | Offen für Remote & Leipzig
+
+---
+
+## Lass uns Connecten
+
+[![LinkedIn](https://www.linkedin.com/in/marvin-sorgatz/)]
