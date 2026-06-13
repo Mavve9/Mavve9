@@ -33,4 +33,4 @@ Praktikumsplatz im QA-Bereich | Offen für Remote & Leipzig
 
 ## Lass uns Connecten
 
-[![LinkedIn](https://www.linkedin.com/in/marvin-sorgatz/)]
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Marvin_Sorgatz-blue?logo=linkedin)](https://www.linkedin.com/in/marvin-sorgatz/)
